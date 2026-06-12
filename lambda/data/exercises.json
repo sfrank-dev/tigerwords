@@ -1,0 +1,56 @@
+[
+  {
+    "id": "animals",
+    "type": "category",
+    "category": "animals",
+    "labelEn": "Animals",
+    "label": { "tr": "Hayvanlar", "de": "Tiere" },
+    "emoji": "🐶",
+    "color": "#F4A261"
+  },
+  {
+    "id": "colors",
+    "type": "category",
+    "category": "colors",
+    "labelEn": "Colors",
+    "label": { "tr": "Renkler", "de": "Farben" },
+    "emoji": "🌈",
+    "color": "#E76F51"
+  },
+  {
+    "id": "household",
+    "type": "category",
+    "category": "household",
+    "labelEn": "At home",
+    "label": { "tr": "Evde", "de": "Zuhause" },
+    "emoji": "🥄",
+    "color": "#2A9D8F"
+  },
+  {
+    "id": "scenery",
+    "type": "category",
+    "category": "scenery",
+    "labelEn": "Nature",
+    "label": { "tr": "Doğa", "de": "Natur" },
+    "emoji": "🌳",
+    "color": "#8AB17D"
+  },
+  {
+    "id": "vehicles",
+    "type": "category",
+    "category": "vehicles",
+    "labelEn": "Vehicles",
+    "label": { "tr": "Taşıtlar", "de": "Fahrzeuge" },
+    "emoji": "🚗",
+    "color": "#457B9D"
+  },
+  {
+    "id": "sounds",
+    "type": "sound",
+    "category": null,
+    "labelEn": "Sound game",
+    "label": { "tr": "Ses oyunu", "de": "Geräusche" },
+    "emoji": "🔊",
+    "color": "#9B5DE5"
+  }
+]

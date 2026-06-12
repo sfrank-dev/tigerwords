@@ -1,0 +1,120 @@
+{
+  "type": "APL",
+  "version": "1.8",
+  "theme": "light",
+  "mainTemplate": {
+    "parameters": ["payload"],
+    "items": [
+      {
+        "type": "Frame",
+        "width": "100vw",
+        "height": "100vh",
+        "backgroundColor": "#FFF4E0",
+        "item": {
+          "type": "Container",
+          "width": "100%",
+          "height": "100%",
+          "direction": "column",
+          "alignItems": "center",
+          "justifyContent": "spaceAround",
+          "items": [
+            {
+              "type": "Text",
+              "text": "${payload.data.title}",
+              "fontSize": "44dp",
+              "fontWeight": "700",
+              "color": "#5C4632",
+              "textAlign": "center"
+            },
+            {
+              "type": "Container",
+              "direction": "row",
+              "width": "100%",
+              "justifyContent": "spaceEvenly",
+              "items": [
+                {
+                  "type": "TouchWrapper",
+                  "width": "40vw",
+                  "height": "58vh",
+                  "onPress": {
+                    "type": "SendEvent",
+                    "arguments": ["selectLanguage", "tr"]
+                  },
+                  "item": {
+                    "type": "Frame",
+                    "width": "100%",
+                    "height": "100%",
+                    "backgroundColor": "#E63946",
+                    "borderRadius": "48dp",
+                    "item": {
+                      "type": "Container",
+                      "width": "100%",
+                      "height": "100%",
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "items": [
+                        {
+                          "type": "Text",
+                          "text": "🇹🇷",
+                          "fontSize": "110dp",
+                          "textAlign": "center"
+                        },
+                        {
+                          "type": "Text",
+                          "text": "Türkçe",
+                          "fontSize": "54dp",
+                          "fontWeight": "700",
+                          "color": "#FFFFFF",
+                          "textAlign": "center"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "TouchWrapper",
+                  "width": "40vw",
+                  "height": "58vh",
+                  "onPress": {
+                    "type": "SendEvent",
+                    "arguments": ["selectLanguage", "de"]
+                  },
+                  "item": {
+                    "type": "Frame",
+                    "width": "100%",
+                    "height": "100%",
+                    "backgroundColor": "#FFB703",
+                    "borderRadius": "48dp",
+                    "item": {
+                      "type": "Container",
+                      "width": "100%",
+                      "height": "100%",
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "items": [
+                        {
+                          "type": "Text",
+                          "text": "🇩🇪",
+                          "fontSize": "110dp",
+                          "textAlign": "center"
+                        },
+                        {
+                          "type": "Text",
+                          "text": "Deutsch",
+                          "fontSize": "54dp",
+                          "fontWeight": "700",
+                          "color": "#4A3500",
+                          "textAlign": "center"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

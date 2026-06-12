@@ -1,0 +1,154 @@
+{
+  "type": "APL",
+  "version": "1.8",
+  "theme": "light",
+  "mainTemplate": {
+    "parameters": ["payload"],
+    "items": [
+      {
+        "type": "Frame",
+        "width": "100vw",
+        "height": "100vh",
+        "backgroundColor": "#FFF4E0",
+        "item": {
+          "type": "Container",
+          "width": "100%",
+          "height": "100%",
+          "direction": "column",
+          "alignItems": "center",
+          "items": [
+            {
+              "type": "Container",
+              "width": "100%",
+              "grow": 1,
+              "alignItems": "center",
+              "justifyContent": "center",
+              "items": [
+                {
+                  "type": "Image",
+                  "source": "${payload.data.imageUrl}",
+                  "width": "46vh",
+                  "height": "46vh",
+                  "scale": "best-fit",
+                  "borderRadius": "32dp"
+                },
+                {
+                  "type": "Text",
+                  "text": "${payload.data.word}",
+                  "spacing": "12dp",
+                  "fontSize": "64dp",
+                  "fontWeight": "800",
+                  "color": "#3A2E20",
+                  "textAlign": "center"
+                }
+              ]
+            },
+            {
+              "type": "Container",
+              "width": "100%",
+              "height": "22vh",
+              "direction": "row",
+              "justifyContent": "spaceEvenly",
+              "alignItems": "center",
+              "items": [
+                {
+                  "type": "TouchWrapper",
+                  "width": "22vw",
+                  "height": "18vh",
+                  "onPress": {
+                    "type": "SendEvent",
+                    "arguments": ["learnRepeat"]
+                  },
+                  "item": {
+                    "type": "Frame",
+                    "width": "100%",
+                    "height": "100%",
+                    "backgroundColor": "#2A9D8F",
+                    "borderRadius": "44dp",
+                    "item": {
+                      "type": "Container",
+                      "width": "100%",
+                      "height": "100%",
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "items": [
+                        {
+                          "type": "Text",
+                          "text": "🔁",
+                          "fontSize": "60dp",
+                          "textAlign": "center"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "TouchWrapper",
+                  "width": "34vw",
+                  "height": "18vh",
+                  "onPress": {
+                    "type": "SendEvent",
+                    "arguments": ["learnNext"]
+                  },
+                  "item": {
+                    "type": "Frame",
+                    "width": "100%",
+                    "height": "100%",
+                    "backgroundColor": "#57CC99",
+                    "borderRadius": "44dp",
+                    "item": {
+                      "type": "Container",
+                      "width": "100%",
+                      "height": "100%",
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "items": [
+                        {
+                          "type": "Text",
+                          "text": "➡️",
+                          "fontSize": "68dp",
+                          "textAlign": "center"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "TouchWrapper",
+                  "width": "22vw",
+                  "height": "18vh",
+                  "onPress": {
+                    "type": "SendEvent",
+                    "arguments": ["goHome"]
+                  },
+                  "item": {
+                    "type": "Frame",
+                    "width": "100%",
+                    "height": "100%",
+                    "backgroundColor": "#BDB2FF",
+                    "borderRadius": "44dp",
+                    "item": {
+                      "type": "Container",
+                      "width": "100%",
+                      "height": "100%",
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "items": [
+                        {
+                          "type": "Text",
+                          "text": "🏠",
+                          "fontSize": "60dp",
+                          "textAlign": "center"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

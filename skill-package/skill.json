@@ -1,0 +1,65 @@
+{
+  "manifest": {
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Tiger Words",
+          "summary": "Toddler Turkish and German first words on Echo Show",
+          "description": "A touch-first vocabulary skill for very young children. Big pictures, big buttons, short spoken words in Turkish or German, a tap-the-picture game, and a sound guessing game.",
+          "examplePhrases": [
+            "Alexa, open tiger words",
+            "Turkish",
+            "animals"
+          ],
+          "keywords": ["toddler", "turkish", "german", "vocabulary", "kids", "learning"],
+          "smallIconUri": "https://placehold.co/108x108/F4A261/FFFFFF/png?text=TW",
+          "largeIconUri": "https://placehold.co/512x512/F4A261/FFFFFF/png?text=TW"
+        },
+        "de-DE": {
+          "name": "Tiger Wörter",
+          "summary": "Erste Wörter auf Türkisch und Deutsch für Kleinkinder",
+          "description": "Eine Vokabel-Skill für sehr kleine Kinder, optimiert für den Touchscreen. Große Bilder, große Buttons, kurze gesprochene Wörter auf Türkisch oder Deutsch, ein Tipp-Spiel und ein Geräusche-Ratespiel.",
+          "examplePhrases": [
+            "Alexa, öffne tiger wörter",
+            "Deutsch",
+            "Tiere"
+          ],
+          "keywords": ["kleinkind", "türkisch", "deutsch", "vokabeln", "kinder", "lernen"],
+          "smallIconUri": "https://placehold.co/108x108/F4A261/FFFFFF/png?text=TW",
+          "largeIconUri": "https://placehold.co/512x512/F4A261/FFFFFF/png?text=TW"
+        }
+      },
+      "category": "EDUCATION_AND_REFERENCE",
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Touch-first skill for Echo Show. Launch, tap a language, tap an exercise card.",
+      "distributionCountries": []
+    },
+    "apis": {
+      "custom": {
+        "interfaces": [
+          {
+            "type": "ALEXA_PRESENTATION_APL"
+          }
+        ]
+      }
+    },
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": true,
+      "isExportCompliant": true,
+      "containsAds": false,
+      "locales": {
+        "en-US": {
+          "privacyPolicyUrl": "",
+          "termsOfUseUrl": ""
+        },
+        "de-DE": {
+          "privacyPolicyUrl": "",
+          "termsOfUseUrl": ""
+        }
+      }
+    }
+  }
+}

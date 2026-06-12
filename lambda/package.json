@@ -1,0 +1,11 @@
+{
+  "name": "tigerger-skill",
+  "version": "1.0.0",
+  "description": "Toddler Turkish/German vocabulary Alexa skill for Echo Show (touch-first, APL)",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-model": "^1.86.0"
+  }
+}

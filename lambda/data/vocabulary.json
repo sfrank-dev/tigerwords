@@ -1,0 +1,219 @@
+[
+  {
+    "id": "cat",
+    "category": "animals",
+    "english": "cat",
+    "turkish": "kedi",
+    "german": "Katze",
+    "imageUrl": "https://placehold.co/600x600/FFE0B2/6D4C41/png?text=Cat",
+    "ssmlTurkish": "<prosody rate=\"90%\">kedi</prosody>",
+    "ssmlGerman": "<voice name=\"Vicki\"><lang xml:lang=\"de-DE\"><prosody rate=\"90%\">Katze</prosody></lang></voice>",
+    "soundUrl": "https://REPLACE-ME.example.com/sounds/cat-meow.mp3",
+    "soundTts": "Meow! Meow!"
+  },
+  {
+    "id": "dog",
+    "category": "animals",
+    "english": "dog",
+    "turkish": "köpek",
+    "german": "Hund",
+    "imageUrl": "https://placehold.co/600x600/FFE0B2/6D4C41/png?text=Dog",
+    "ssmlTurkish": "<prosody rate=\"90%\">köpek</prosody>",
+    "soundUrl": "https://REPLACE-ME.example.com/sounds/dog-bark.mp3",
+    "soundTts": "Woof! Woof!"
+  },
+  {
+    "id": "cow",
+    "category": "animals",
+    "english": "cow",
+    "turkish": "inek",
+    "german": "Kuh",
+    "imageUrl": "https://placehold.co/600x600/FFE0B2/6D4C41/png?text=Cow",
+    "soundUrl": "https://REPLACE-ME.example.com/sounds/cow-moo.mp3",
+    "soundTts": "Moo! Moo!"
+  },
+  {
+    "id": "bird",
+    "category": "animals",
+    "english": "bird",
+    "turkish": "kuş",
+    "german": "Vogel",
+    "imageUrl": "https://placehold.co/600x600/FFE0B2/6D4C41/png?text=Bird",
+    "soundUrl": "https://REPLACE-ME.example.com/sounds/bird-tweet.mp3",
+    "soundTts": "Tweet tweet!"
+  },
+  {
+    "id": "fish",
+    "category": "animals",
+    "english": "fish",
+    "turkish": "balık",
+    "german": "Fisch",
+    "imageUrl": "https://placehold.co/600x600/FFE0B2/6D4C41/png?text=Fish"
+  },
+  {
+    "id": "red",
+    "category": "colors",
+    "english": "red",
+    "turkish": "kırmızı",
+    "german": "rot",
+    "imageUrl": "https://placehold.co/600x600/E03131/FFFFFF/png?text=Red"
+  },
+  {
+    "id": "blue",
+    "category": "colors",
+    "english": "blue",
+    "turkish": "mavi",
+    "german": "blau",
+    "imageUrl": "https://placehold.co/600x600/1971C2/FFFFFF/png?text=Blue"
+  },
+  {
+    "id": "green",
+    "category": "colors",
+    "english": "green",
+    "turkish": "yeşil",
+    "german": "grün",
+    "imageUrl": "https://placehold.co/600x600/2F9E44/FFFFFF/png?text=Green"
+  },
+  {
+    "id": "yellow",
+    "category": "colors",
+    "english": "yellow",
+    "turkish": "sarı",
+    "german": "gelb",
+    "imageUrl": "https://placehold.co/600x600/FCC419/664D03/png?text=Yellow"
+  },
+  {
+    "id": "white",
+    "category": "colors",
+    "english": "white",
+    "turkish": "beyaz",
+    "german": "weiß",
+    "imageUrl": "https://placehold.co/600x600/F8F9FA/ADB5BD/png?text=White"
+  },
+  {
+    "id": "chair",
+    "category": "household",
+    "english": "chair",
+    "turkish": "sandalye",
+    "german": "Stuhl",
+    "imageUrl": "https://placehold.co/600x600/D0EBFF/1864AB/png?text=Chair"
+  },
+  {
+    "id": "table",
+    "category": "household",
+    "english": "table",
+    "turkish": "masa",
+    "german": "Tisch",
+    "imageUrl": "https://placehold.co/600x600/D0EBFF/1864AB/png?text=Table"
+  },
+  {
+    "id": "cup",
+    "category": "household",
+    "english": "cup",
+    "turkish": "fincan",
+    "german": "Tasse",
+    "imageUrl": "https://placehold.co/600x600/D0EBFF/1864AB/png?text=Cup"
+  },
+  {
+    "id": "spoon",
+    "category": "household",
+    "english": "spoon",
+    "turkish": "kaşık",
+    "german": "Löffel",
+    "imageUrl": "https://placehold.co/600x600/D0EBFF/1864AB/png?text=Spoon"
+  },
+  {
+    "id": "bed",
+    "category": "household",
+    "english": "bed",
+    "turkish": "yatak",
+    "german": "Bett",
+    "imageUrl": "https://placehold.co/600x600/D0EBFF/1864AB/png?text=Bed"
+  },
+  {
+    "id": "sun",
+    "category": "scenery",
+    "english": "sun",
+    "turkish": "güneş",
+    "german": "Sonne",
+    "imageUrl": "https://placehold.co/600x600/D3F9D8/2B8A3E/png?text=Sun"
+  },
+  {
+    "id": "tree",
+    "category": "scenery",
+    "english": "tree",
+    "turkish": "ağaç",
+    "german": "Baum",
+    "imageUrl": "https://placehold.co/600x600/D3F9D8/2B8A3E/png?text=Tree"
+  },
+  {
+    "id": "flower",
+    "category": "scenery",
+    "english": "flower",
+    "turkish": "çiçek",
+    "german": "Blume",
+    "imageUrl": "https://placehold.co/600x600/D3F9D8/2B8A3E/png?text=Flower"
+  },
+  {
+    "id": "cloud",
+    "category": "scenery",
+    "english": "cloud",
+    "turkish": "bulut",
+    "german": "Wolke",
+    "imageUrl": "https://placehold.co/600x600/D3F9D8/2B8A3E/png?text=Cloud"
+  },
+  {
+    "id": "mountain",
+    "category": "scenery",
+    "english": "mountain",
+    "turkish": "dağ",
+    "german": "Berg",
+    "imageUrl": "https://placehold.co/600x600/D3F9D8/2B8A3E/png?text=Mountain"
+  },
+  {
+    "id": "car",
+    "category": "vehicles",
+    "english": "car",
+    "turkish": "araba",
+    "german": "Auto",
+    "imageUrl": "https://placehold.co/600x600/E5DBFF/5F3DC4/png?text=Car",
+    "soundUrl": "https://REPLACE-ME.example.com/sounds/car-horn.mp3",
+    "soundTts": "Beep beep!"
+  },
+  {
+    "id": "bus",
+    "category": "vehicles",
+    "english": "bus",
+    "turkish": "otobüs",
+    "german": "Bus",
+    "imageUrl": "https://placehold.co/600x600/E5DBFF/5F3DC4/png?text=Bus"
+  },
+  {
+    "id": "train",
+    "category": "vehicles",
+    "english": "train",
+    "turkish": "tren",
+    "german": "Zug",
+    "imageUrl": "https://placehold.co/600x600/E5DBFF/5F3DC4/png?text=Train",
+    "soundUrl": "https://REPLACE-ME.example.com/sounds/train.mp3",
+    "soundTts": "Choo choo!"
+  },
+  {
+    "id": "airplane",
+    "category": "vehicles",
+    "english": "airplane",
+    "turkish": "uçak",
+    "german": "Flugzeug",
+    "imageUrl": "https://placehold.co/600x600/E5DBFF/5F3DC4/png?text=Airplane",
+    "soundUrl": "https://REPLACE-ME.example.com/sounds/airplane.mp3",
+    "soundTts": "Whoosh!"
+  },
+  {
+    "id": "bicycle",
+    "category": "vehicles",
+    "english": "bicycle",
+    "turkish": "bisiklet",
+    "german": "Fahrrad",
+    "imageUrl": "https://placehold.co/600x600/E5DBFF/5F3DC4/png?text=Bicycle"
+  }
+]

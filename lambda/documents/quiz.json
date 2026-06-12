@@ -1,0 +1,151 @@
+{
+  "type": "APL",
+  "version": "1.8",
+  "theme": "light",
+  "mainTemplate": {
+    "parameters": ["payload"],
+    "items": [
+      {
+        "type": "Frame",
+        "width": "100vw",
+        "height": "100vh",
+        "backgroundColor": "#FFF4E0",
+        "item": {
+          "type": "Container",
+          "width": "100%",
+          "height": "100%",
+          "direction": "column",
+          "items": [
+            {
+              "type": "Container",
+              "width": "100%",
+              "height": "18vh",
+              "direction": "row",
+              "alignItems": "center",
+              "justifyContent": "spaceBetween",
+              "paddingLeft": "16dp",
+              "paddingRight": "16dp",
+              "items": [
+                {
+                  "type": "TouchWrapper",
+                  "width": "14vw",
+                  "height": "14vh",
+                  "onPress": {
+                    "type": "SendEvent",
+                    "arguments": ["goHome"]
+                  },
+                  "item": {
+                    "type": "Frame",
+                    "width": "100%",
+                    "height": "100%",
+                    "backgroundColor": "#BDB2FF",
+                    "borderRadius": "32dp",
+                    "item": {
+                      "type": "Container",
+                      "width": "100%",
+                      "height": "100%",
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "items": [
+                        {
+                          "type": "Text",
+                          "text": "🏠",
+                          "fontSize": "44dp",
+                          "textAlign": "center"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "type": "Text",
+                  "text": "${payload.data.promptText}",
+                  "grow": 1,
+                  "fontSize": "52dp",
+                  "fontWeight": "800",
+                  "color": "#3A2E20",
+                  "textAlign": "center"
+                },
+                {
+                  "type": "TouchWrapper",
+                  "width": "14vw",
+                  "height": "14vh",
+                  "onPress": {
+                    "type": "SendEvent",
+                    "arguments": ["quizRepeat"]
+                  },
+                  "item": {
+                    "type": "Frame",
+                    "width": "100%",
+                    "height": "100%",
+                    "backgroundColor": "#2A9D8F",
+                    "borderRadius": "32dp",
+                    "item": {
+                      "type": "Container",
+                      "width": "100%",
+                      "height": "100%",
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "items": [
+                        {
+                          "type": "Text",
+                          "text": "🔊",
+                          "fontSize": "44dp",
+                          "textAlign": "center"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "Container",
+              "width": "100%",
+              "grow": 1,
+              "direction": "row",
+              "justifyContent": "spaceEvenly",
+              "alignItems": "center",
+              "data": "${payload.data.choices}",
+              "items": [
+                {
+                  "type": "TouchWrapper",
+                  "width": "28vw",
+                  "height": "62vh",
+                  "onPress": {
+                    "type": "SendEvent",
+                    "arguments": ["quizAnswer", "${data.id}"]
+                  },
+                  "item": {
+                    "type": "Frame",
+                    "width": "100%",
+                    "height": "100%",
+                    "backgroundColor": "#FFFFFF",
+                    "borderRadius": "32dp",
+                    "item": {
+                      "type": "Container",
+                      "width": "100%",
+                      "height": "100%",
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                      "items": [
+                        {
+                          "type": "Image",
+                          "source": "${data.imageUrl}",
+                          "width": "26vw",
+                          "height": "26vw",
+                          "scale": "best-fit",
+                          "borderRadius": "24dp"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "tiger wörter",
+      "intents": [
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] },
+        { "name": "AMAZON.NextIntent", "samples": [] },
+        { "name": "AMAZON.RepeatIntent", "samples": [] },
+        {
+          "name": "SetLanguageIntent",
+          "slots": [{ "name": "language", "type": "LanguageType" }],
+          "samples": [
+            "{language}",
+            "{language} bitte",
+            "ich möchte {language}",
+            "lass uns {language} lernen",
+            "wechsle zu {language}"
+          ]
+        },
+        {
+          "name": "SelectExerciseIntent",
+          "slots": [{ "name": "exercise", "type": "ExerciseType" }],
+          "samples": [
+            "{exercise}",
+            "spiel {exercise}",
+            "öffne {exercise}",
+            "lass uns {exercise} spielen",
+            "starte {exercise}"
+          ]
+        },
+        {
+          "name": "QuizAnswerIntent",
+          "slots": [{ "name": "answer", "type": "VocabWord" }],
+          "samples": [
+            "{answer}",
+            "das ist {answer}",
+            "ein {answer}",
+            "eine {answer}",
+            "ich glaube {answer}"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "LanguageType",
+          "values": [
+            { "id": "tr", "name": { "value": "Türkisch", "synonyms": ["türkçe", "turkce"] } },
+            { "id": "de", "name": { "value": "Deutsch", "synonyms": ["german", "almanca"] } }
+          ]
+        },
+        {
+          "name": "ExerciseType",
+          "values": [
+            { "id": "animals", "name": { "value": "Tiere", "synonyms": ["die tiere", "hayvanlar", "animals"] } },
+            { "id": "colors", "name": { "value": "Farben", "synonyms": ["die farben", "renkler", "colors"] } },
+            { "id": "household", "name": { "value": "Zuhause", "synonyms": ["haushalt", "zu hause", "evde", "home"] } },
+            { "id": "scenery", "name": { "value": "Natur", "synonyms": ["draußen", "doğa", "nature"] } },
+            { "id": "vehicles", "name": { "value": "Fahrzeuge", "synonyms": ["autos", "taşıtlar", "vehicles"] } },
+            { "id": "sounds", "name": { "value": "Geräusche", "synonyms": ["geräuschespiel", "töne", "ses oyunu", "sounds"] } }
+          ]
+        },
+        {
+          "name": "VocabWord",
+          "values": [
+            { "id": "cat", "name": { "value": "Katze", "synonyms": ["kedi", "cat"] } },
+            { "id": "dog", "name": { "value": "Hund", "synonyms": ["köpek", "dog"] } },
+            { "id": "cow", "name": { "value": "Kuh", "synonyms": ["inek", "cow"] } },
+            { "id": "bird", "name": { "value": "Vogel", "synonyms": ["kuş", "bird"] } },
+            { "id": "fish", "name": { "value": "Fisch", "synonyms": ["balık", "fish"] } },
+            { "id": "red", "name": { "value": "rot", "synonyms": ["kırmızı", "red"] } },
+            { "id": "blue", "name": { "value": "blau", "synonyms": ["mavi", "blue"] } },
+            { "id": "green", "name": { "value": "grün", "synonyms": ["yeşil", "green"] } },
+            { "id": "yellow", "name": { "value": "gelb", "synonyms": ["sarı", "yellow"] } },
+            { "id": "white", "name": { "value": "weiß", "synonyms": ["beyaz", "white"] } },
+            { "id": "chair", "name": { "value": "Stuhl", "synonyms": ["sandalye", "chair"] } },
+            { "id": "table", "name": { "value": "Tisch", "synonyms": ["masa", "table"] } },
+            { "id": "cup", "name": { "value": "Tasse", "synonyms": ["fincan", "cup"] } },
+            { "id": "spoon", "name": { "value": "Löffel", "synonyms": ["kaşık", "spoon"] } },
+            { "id": "bed", "name": { "value": "Bett", "synonyms": ["yatak", "bed"] } },
+            { "id": "sun", "name": { "value": "Sonne", "synonyms": ["güneş", "sun"] } },
+            { "id": "tree", "name": { "value": "Baum", "synonyms": ["ağaç", "tree"] } },
+            { "id": "flower", "name": { "value": "Blume", "synonyms": ["çiçek", "flower"] } },
+            { "id": "cloud", "name": { "value": "Wolke", "synonyms": ["bulut", "cloud"] } },
+            { "id": "mountain", "name": { "value": "Berg", "synonyms": ["dağ", "mountain"] } },
+            { "id": "car", "name": { "value": "Auto", "synonyms": ["araba", "car"] } },
+            { "id": "bus", "name": { "value": "Bus", "synonyms": ["otobüs"] } },
+            { "id": "train", "name": { "value": "Zug", "synonyms": ["tren", "train"] } },
+            { "id": "airplane", "name": { "value": "Flugzeug", "synonyms": ["uçak", "airplane"] } },
+            { "id": "bicycle", "name": { "value": "Fahrrad", "synonyms": ["bisiklet", "bicycle"] } }
+          ]
+        }
+      ]
+    }
+  }
+}
